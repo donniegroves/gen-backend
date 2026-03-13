@@ -16,6 +16,8 @@
 /public/build
 /public/hot
 /public/storage
+*.sqlite
+*.sqlite-journal
 /storage/*.key
 /storage/pail
 /vendor
